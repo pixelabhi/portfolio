@@ -1,0 +1,258 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+}
+
+const {
+  title = "Abhilasha Dhar · UI/UX Designer & BCA Student",
+  description = "Selected product and UI/UX design work by Abhilasha Dhar, BCA student at Kazi Nazrul University and aspiring UI/UX Designer.",
+  image = "/og-image.svg",
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://abhilashadhar.design');
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- SEO Meta Tags -->
+    <title>{title}</title>
+    <meta name="title" content={title} />
+    <meta name="description" content={description} />
+    <meta name="author" content="Abhilasha Dhar" />
+    <link rel="canonical" href={canonicalURL} />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(image, canonicalURL)} />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={canonicalURL} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={new URL(image, canonicalURL)} />
+
+    <!-- Fonts: Plus Jakarta Sans, Playfair Display (Serif) & Consolas/Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Zero-Flash Theme Script -->
+    <script is:inline>
+      const getInitialTheme = () => {
+        if (typeof localStorage !== 'undefined' && localStorage.getItem('theme')) {
+          return localStorage.getItem('theme');
+        }
+        if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          return 'dark';
+        }
+        return 'light';
+      };
+      const theme = getInitialTheme();
+      if (theme === 'dark') {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+  </head>
+  <body class="min-h-screen paper-texture relative selection:bg-wine-100 dark:selection:bg-wine-950 selection:text-wine-600 dark:selection:text-wine-400">
+    
+    <!-- Custom Minimalist Cursor Follower -->
+    <div id="cursor-dot" class="fixed top-0 left-0 w-2.5 h-2.5 bg-wine-500 dark:bg-wine-400 rounded-full pointer-events-none z-50 -translate-x-1/2 -translate-y-1/2 transition-transform duration-75 ease-out opacity-0 hidden md:block"></div>
+    <div id="cursor-ring" class="fixed top-0 left-0 w-7 h-7 border border-wine-500/40 rounded-full pointer-events-none z-50 -translate-x-1/2 -translate-y-1/2 transition-all duration-200 ease-out opacity-0 hidden md:block"></div>
+
+    <!-- Tanuja-style Nav Header -->
+    <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-linen-100/90 dark:bg-darkLinen-900/90 border-b border-linen-300 dark:border-darkLinen-500 transition-colors">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 h-24 flex items-center justify-between">
+        
+        <!-- Brand Lockup -->
+        <a href="#hero" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-white dark:bg-darkLinen-700 border border-linen-300 dark:border-darkLinen-500 flex items-center justify-center text-wine-500 dark:text-wine-400 shadow-sm transition-transform group-hover:scale-105 duration-200">
+            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none">
+              <path 
+                d="M 52 14 L 52 38 C 52 50 40 50 32 38 C 24 26 12 26 12 38 C 12 50 24 50 32 38 C 40 26 52 26 52 38" 
+                stroke="currentColor" 
+                stroke-width="5" 
+                stroke-linecap="round" 
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div>
+            <span class="font-semibold text-base text-ink-900 dark:text-linen-100 block tracking-tight leading-tight">Abhilasha Dhar</span>
+            <small class="block text-[11px] font-mono tracking-wider text-ink-700 dark:text-ink-500 uppercase mt-0.5">UI/UX Designer</small>
+          </div>
+        </a>
+
+        <!-- Center Nav Links -->
+        <nav class="hidden md:flex items-center gap-9 text-sm text-ink-700 dark:text-linen-300">
+          <a href="#about" class="hover:text-ink-900 dark:hover:text-white transition-colors relative py-1 hover:border-b-2 hover:border-wine-500">About</a>
+          <a href="#work" class="hover:text-ink-900 dark:hover:text-white transition-colors relative py-1 hover:border-b-2 hover:border-wine-500">Selected Work</a>
+          <a href="#skills" class="hover:text-ink-900 dark:hover:text-white transition-colors relative py-1 hover:border-b-2 hover:border-wine-500">Toolkit</a>
+          <a href="#experience" class="hover:text-ink-900 dark:hover:text-white transition-colors relative py-1 hover:border-b-2 hover:border-wine-500">Background</a>
+          <a href="#contact" class="hover:text-ink-900 dark:hover:text-white transition-colors relative py-1 hover:border-b-2 hover:border-wine-500">Contact</a>
+        </nav>
+
+        <!-- Right Side: Contact Nav Pill & Theme Toggle -->
+        <div class="flex items-center gap-4">
+          
+          <!-- Bordered Contact Nav Pill (Tanuja Style) -->
+          <a
+            href="mailto:abhilashadhar6@gmail.com"
+            class="hidden sm:inline-flex items-center gap-3 px-5 py-2.5 rounded-xl border border-linen-400 dark:border-darkLinen-500 bg-white/80 dark:bg-darkLinen-700/80 hover:bg-wine-500 hover:text-white hover:border-wine-500 dark:hover:bg-wine-500 dark:hover:text-white text-xs font-semibold tracking-tight transition-all duration-200 shadow-sm"
+          >
+            <span>Get in touch</span>
+            <span class="text-wine-500 dark:text-wine-400 font-bold group-hover:text-white">↗</span>
+          </a>
+
+          <!-- Minimalist Theme Toggle Button -->
+          <button
+            id="theme-toggle"
+            aria-label="Toggle light and dark mode"
+            class="w-10 h-10 rounded-xl border border-linen-300 dark:border-darkLinen-500 bg-white dark:bg-darkLinen-700 flex items-center justify-center text-ink-700 dark:text-linen-200 hover:text-wine-500 dark:hover:text-wine-400 transition-colors shadow-sm"
+          >
+            <!-- Sun icon -->
+            <svg id="theme-sun" class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <!-- Moon icon -->
+            <svg id="theme-moon" class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            class="md:hidden w-10 h-10 rounded-xl border border-linen-300 dark:border-darkLinen-500 bg-white dark:bg-darkLinen-700 flex items-center justify-center text-ink-900 dark:text-linen-100"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown -->
+      <div id="mobile-menu" class="hidden md:hidden px-6 pt-3 pb-6 border-b border-linen-300 dark:border-darkLinen-500 bg-linen-50 dark:bg-darkLinen-800">
+        <div class="flex flex-col gap-4 text-base font-medium text-ink-900 dark:text-linen-100">
+          <a href="#about" class="py-2 hover:text-wine-500 transition-colors">About</a>
+          <a href="#work" class="py-2 hover:text-wine-500 transition-colors">Selected Work</a>
+          <a href="#skills" class="py-2 hover:text-wine-500 transition-colors">Toolkit</a>
+          <a href="#experience" class="py-2 hover:text-wine-500 transition-colors">Background &amp; Certs</a>
+          <a href="#contact" class="py-2 hover:text-wine-500 transition-colors">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="w-full">
+      <slot />
+    </main>
+
+    <!-- Tanuja-style Editorial Footer -->
+    <footer class="border-t border-linen-300 dark:border-darkLinen-500 py-16 bg-linen-50 dark:bg-darkLinen-800 mt-28">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        <div>
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg bg-ink-900 dark:bg-linen-100 text-white dark:text-ink-900 flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 64 64" fill="none">
+                <path 
+                  d="M 52 14 L 52 38 C 52 50 40 50 32 38 C 24 26 12 26 12 38 C 12 50 24 50 32 38 C 40 26 52 26 52 38" 
+                  stroke="currentColor" 
+                  stroke-width="5" 
+                  stroke-linecap="round" 
+                  stroke-linejoin="round" 
+                />
+              </svg>
+            </div>
+            <span class="font-bold text-lg text-ink-900 dark:text-linen-100 tracking-tight">Abhilasha Dhar</span>
+          </div>
+          <p class="text-xs font-mono text-ink-700 dark:text-ink-500 mt-2 uppercase tracking-wider">
+            UI/UX Designer &bull; BCA Student @ Kazi Nazrul University
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-8 text-xs font-mono tracking-wider text-ink-700 dark:text-linen-300">
+          <a href="mailto:abhilashadhar6@gmail.com" class="hover:text-wine-500 transition-colors">EMAIL</a>
+          <a href="https://www.linkedin.com/in/abhilasha-dhar-47a2a7355" target="_blank" rel="noopener noreferrer" class="hover:text-wine-500 transition-colors">LINKEDIN ↗</a>
+          <a href="tel:9339654722" class="hover:text-wine-500 transition-colors">+91 9339654722</a>
+        </div>
+
+        <div class="text-[11px] font-mono text-ink-500 dark:text-darkLinen-500">
+          &copy; 2026 Abhilasha Dhar &bull; Crafted with care
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+      // Theme toggle
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+          const isDark = document.documentElement.classList.toggle('dark');
+          localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        });
+      }
+
+      // Mobile menu
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      // Minimalist cursor follower
+      const dot = document.getElementById('cursor-dot');
+      const ring = document.getElementById('cursor-ring');
+      if (dot && ring && window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        let mouseX = 0, mouseY = 0;
+        let ringX = 0, ringY = 0;
+
+        window.addEventListener('mousemove', (e) => {
+          mouseX = e.clientX;
+          mouseY = e.clientY;
+          dot.style.opacity = '1';
+          ring.style.opacity = '1';
+          dot.style.transform = `translate(${mouseX}px, ${mouseY}px)`;
+        });
+
+        const animateRing = () => {
+          ringX += (mouseX - ringX) * 0.18;
+          ringY += (mouseY - ringY) * 0.18;
+          ring.style.transform = `translate(${ringX}px, ${ringY}px)`;
+          requestAnimationFrame(animateRing);
+        };
+        requestAnimationFrame(animateRing);
+      }
+    </script>
+  </body>
+</html>

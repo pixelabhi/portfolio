@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080c14" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="ad-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="card-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)" />
+
+  <!-- Subtle Blueprint / Design Grid -->
+  <g stroke="#1e293b" stroke-width="1" stroke-dasharray="4 8" opacity="0.4">
+    <line x1="80" y1="0" x2="80" y2="630" />
+    <line x1="400" y1="0" x2="400" y2="630" />
+    <line x1="800" y1="0" x2="800" y2="630" />
+    <line x1="1120" y1="0" x2="1120" y2="630" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="510" x2="1200" y2="510" />
+  </g>
+
+  <!-- Frame / Card -->
+  <rect x="80" y="70" width="1040" height="490" rx="24" fill="#0c1322" stroke="url(#card-border)" stroke-width="1.5" />
+
+  <!-- Logo Mark -->
+  <g transform="translate(140, 130) scale(1.6)">
+    <path 
+      d="M 52 14 L 52 38 C 52 50 40 50 32 38 C 24 26 12 26 12 38 C 12 50 24 50 32 38 C 40 26 52 26 52 38" 
+      stroke="url(#ad-grad)" 
+      stroke-width="5" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Name & Title -->
+  <text x="270" y="180" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.03em">Abhilasha Dhar</text>
+  <text x="270" y="215" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="0.15em">UI/UX DESIGNER • DIGITAL CRAFT</text>
+
+  <!-- Bio Quote -->
+  <text x="140" y="320" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400">
+    BCA student &amp; aspiring UI/UX Designer passionate about crafting
+  </text>
+  <text x="140" y="360" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="500">
+    thoughtful, intuitive, and human-centered digital experiences.
+  </text>
+
+  <!-- Tags / Pills -->
+  <g transform="translate(140, 430)">
+    <rect x="0" y="0" width="140" height="40" rx="8" fill="#162238" stroke="#1e293b" />
+    <text x="70" y="25" fill="#38bdf8" font-family="monospace" font-size="14" text-anchor="middle">Figma</text>
+
+    <rect x="155" y="0" width="160" height="40" rx="8" fill="#162238" stroke="#1e293b" />
+    <text x="235" y="25" fill="#38bdf8" font-family="monospace" font-size="14" text-anchor="middle">UX Research</text>
+
+    <rect x="330" y="0" width="170" height="40" rx="8" fill="#162238" stroke="#1e293b" />
+    <text x="415" y="25" fill="#38bdf8" font-family="monospace" font-size="14" text-anchor="middle">Wireframing</text>
+
+    <rect x="515" y="0" width="170" height="40" rx="8" fill="#162238" stroke="#1e293b" />
+    <text x="600" y="25" fill="#38bdf8" font-family="monospace" font-size="14" text-anchor="middle">Prototyping</text>
+  </g>
+
+  <!-- Location & Availability Badge -->
+  <g transform="translate(860, 435)">
+    <circle cx="10" cy="15" r="5" fill="#10b981" />
+    <text x="25" y="20" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" font-weight="500">Open for Internships</text>
+  </g>
+</svg>

@@ -1,0 +1,323 @@
+---
+// Tanuja-inspired Selected Work Section with Interactive Figma Dev Inspection
+---
+
+<section id="work" class="py-20 md:py-28 border-b border-linen-300 dark:border-darkLinen-500">
+  <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12">
+    
+    <!-- Section Heading -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+      <div>
+        <div class="flex items-center gap-2 mb-3 text-xs font-mono tracking-widest uppercase text-wine-500 dark:text-wine-400 font-semibold">
+          <span>03 // SELECTED WORK &bull; CASE STUDY</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-normal text-ink-900 dark:text-linen-100 tracking-tight leading-tight">
+          Crafted in Figma. Tested for <em>people</em>.
+        </h2>
+      </div>
+      <p class="text-sm font-mono text-ink-700 dark:text-linen-300 max-w-sm">
+        Interactive case studies featuring responsive mobile/desktop screens, user flows, and live token inspect.
+      </p>
+    </div>
+
+    <!-- Featured Project Showcase Container (Tanuja Style) -->
+    <div class="rounded-3xl border border-linen-300 dark:border-darkLinen-500 bg-white dark:bg-darkLinen-700 shadow-md overflow-hidden card-tanuja">
+      
+      <!-- Top Navigation & View Mode Switcher -->
+      <div class="px-6 py-4 border-b border-linen-300 dark:border-darkLinen-500 bg-linen-50/80 dark:bg-darkLinen-800/80 flex flex-wrap items-center justify-between gap-4">
+        
+        <div class="flex items-center gap-3 font-mono text-xs">
+          <span class="text-wine-500 font-bold text-sm">01</span>
+          <span class="text-linen-400 dark:text-darkLinen-500">/</span>
+          <span class="font-bold text-ink-900 dark:text-linen-100 uppercase tracking-wider">Responsive Mobile &amp; Web UI Flow</span>
+        </div>
+
+        <!-- Mode Buttons -->
+        <div class="flex items-center bg-linen-200/80 dark:bg-darkLinen-600/90 p-1 rounded-xl text-xs font-mono" role="tablist">
+          <button
+            id="tab-ui"
+            role="tab"
+            aria-selected="true"
+            class="px-3.5 py-1.5 rounded-lg bg-white dark:bg-darkLinen-800 text-wine-600 dark:text-wine-400 font-semibold shadow-sm transition-all flex items-center gap-1.5"
+          >
+            <span>Hi-Fi Screens</span>
+          </button>
+
+          <button
+            id="tab-wireframe"
+            role="tab"
+            aria-selected="false"
+            class="px-3.5 py-1.5 rounded-lg text-ink-700 dark:text-linen-300 hover:text-ink-900 dark:hover:text-white transition-all flex items-center gap-1.5"
+          >
+            <span>Wireframe / Flow</span>
+          </button>
+
+          <button
+            id="tab-inspect"
+            role="tab"
+            aria-selected="false"
+            class="px-3.5 py-1.5 rounded-lg text-ink-700 dark:text-linen-300 hover:text-ink-900 dark:hover:text-white transition-all flex items-center gap-1.5"
+          >
+            <span class="text-wine-500 font-bold">&bull;</span>
+            <span class="font-semibold text-wine-600 dark:text-wine-400">Figma Inspect</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Main Showcase Canvas -->
+      <div class="p-8 md:p-12 bg-linen-100/60 dark:bg-darkLinen-900/60 min-h-[460px] flex items-center justify-center">
+        
+        <!-- View 1: Hi-Fi Screens -->
+        <div id="view-ui" class="w-full transition-opacity duration-300">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+            
+            <!-- Mobile Frame (5 cols) -->
+            <div class="md:col-span-5 flex justify-center">
+              <div class="w-64 rounded-[36px] p-3.5 bg-ink-900 border-4 border-ink-800 shadow-2xl relative">
+                <div class="w-20 h-3.5 bg-black rounded-full mx-auto mb-3"></div>
+
+                <div class="rounded-[24px] bg-white dark:bg-darkLinen-800 p-4 border border-linen-200 dark:border-darkLinen-600 text-ink-900 dark:text-white space-y-4">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div class="text-[10px] font-mono text-ink-500 uppercase">Welcome back</div>
+                      <div class="text-sm font-bold">Explore Projects</div>
+                    </div>
+                    <div class="w-7 h-7 rounded-full bg-wine-500 text-white flex items-center justify-center text-xs font-bold">AD</div>
+                  </div>
+
+                  <div class="p-3.5 rounded-xl bg-gradient-to-br from-wine-500 to-wine-600 text-white shadow-sm">
+                    <div class="text-[10px] font-mono opacity-80 uppercase tracking-wider">Figma Design System</div>
+                    <div class="text-base font-bold mt-0.5">8pt Auto-Layout</div>
+                    <div class="text-[10px] mt-2 flex items-center justify-between opacity-90 font-mono">
+                      <span>Usability: 96%</span>
+                      <span>WCAG AAA</span>
+                    </div>
+                  </div>
+
+                  <div class="space-y-2">
+                    <div class="p-2.5 rounded-lg border border-linen-300 dark:border-darkLinen-600 bg-linen-50 dark:bg-darkLinen-700 flex items-center justify-between text-xs">
+                      <span class="font-medium">User Authentication Flow</span>
+                      <span class="text-[10px] text-wine-500 font-mono font-bold">Done</span>
+                    </div>
+                    <div class="p-2.5 rounded-lg border border-linen-300 dark:border-darkLinen-600 bg-linen-50 dark:bg-darkLinen-700 flex items-center justify-between text-xs">
+                      <span class="font-medium">Dashboard Responsive Grid</span>
+                      <span class="text-[10px] text-wine-500 font-mono font-bold">Active</span>
+                    </div>
+                    <div class="p-2.5 rounded-lg border border-linen-300 dark:border-darkLinen-600 bg-linen-50 dark:bg-darkLinen-700 flex items-center justify-between text-xs">
+                      <span class="font-medium">Design System Tokens</span>
+                      <span class="text-[10px] text-ink-500 font-mono">16 Tokens</span>
+                    </div>
+                  </div>
+
+                  <button class="w-full py-2.5 rounded-xl bg-ink-900 dark:bg-linen-100 text-white dark:text-ink-900 text-xs font-bold shadow-sm">
+                    Interactive Prototype &rarr;
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Details Column (7 cols) -->
+            <div class="md:col-span-7 space-y-6">
+              <div>
+                <span class="text-xs font-mono text-wine-500 dark:text-wine-400 font-semibold uppercase tracking-wider block mb-2">Practice Project &bull; 2026</span>
+                <h3 class="text-2xl sm:text-3xl font-bold text-ink-900 dark:text-linen-100 tracking-tight">Responsive Digital Interface &amp; User Flow</h3>
+                <p class="text-ink-700 dark:text-linen-300 text-sm sm:text-base leading-relaxed mt-3">
+                  An end-to-end Figma project focusing on ergonomic thumb zones on mobile, high-contrast typography, and smooth responsive breakpoint scaling for desktop web screens.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4 text-xs font-mono">
+                <div class="p-3.5 rounded-xl bg-white dark:bg-darkLinen-800 border border-linen-300 dark:border-darkLinen-600">
+                  <div class="text-ink-500 dark:text-darkLinen-500 uppercase tracking-wider font-semibold">TOOLING</div>
+                  <div class="text-ink-900 dark:text-white font-bold mt-1">Figma &bull; AutoLayout</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-white dark:bg-darkLinen-800 border border-linen-300 dark:border-darkLinen-600">
+                  <div class="text-ink-500 dark:text-darkLinen-500 uppercase tracking-wider font-semibold">DELIVERABLES</div>
+                  <div class="text-ink-900 dark:text-white font-bold mt-1">Wireframes &bull; Prototypes</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-white dark:bg-darkLinen-800 border border-linen-300 dark:border-darkLinen-600">
+                  <div class="text-ink-500 dark:text-darkLinen-500 uppercase tracking-wider font-semibold">ROLE</div>
+                  <div class="text-ink-900 dark:text-white font-bold mt-1">UI/UX Designer</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-white dark:bg-darkLinen-800 border border-linen-300 dark:border-darkLinen-600">
+                  <div class="text-ink-500 dark:text-darkLinen-500 uppercase tracking-wider font-semibold">EVALUATION</div>
+                  <div class="text-ink-900 dark:text-white font-bold mt-1">Peer Usability Tasks</div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-6 pt-2 text-xs font-mono text-ink-700 dark:text-linen-300">
+                <span class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-wine-500"></span>
+                  Verified 8pt Grid Scaling
+                </span>
+                <span class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-wine-500"></span>
+                  WCAG AA Contrast Checked
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- View 2: Wireframe / Flow (Hidden by default) -->
+        <div id="view-wireframe" class="w-full hidden transition-opacity duration-300">
+          <div class="space-y-6">
+            <div class="text-center max-w-lg mx-auto">
+              <span class="text-xs font-mono uppercase text-wine-500 font-semibold tracking-wider">Information Architecture</span>
+              <h4 class="text-xl font-bold text-ink-900 dark:text-white mt-1">User Journey &amp; Blueprint Flow</h4>
+              <p class="text-xs text-ink-700 dark:text-linen-300 mt-1">Establishing information hierarchy and task completion before applying visual styling.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono text-xs">
+              <div class="p-4 rounded-2xl bg-white dark:bg-darkLinen-800 border-2 border-dashed border-linen-300 dark:border-darkLinen-600">
+                <div class="flex justify-between text-ink-500 pb-2 border-b border-linen-200 dark:border-darkLinen-600 mb-3">
+                  <span>01_LANDING</span>
+                  <span class="text-wine-500">Node #1</span>
+                </div>
+                <div class="space-y-2">
+                  <div class="h-4 bg-linen-200 dark:bg-darkLinen-600 rounded w-3/4"></div>
+                  <div class="h-3 bg-linen-100 dark:bg-darkLinen-700 rounded w-full"></div>
+                  <div class="h-16 border border-dashed border-linen-300 dark:border-darkLinen-600 rounded-lg flex items-center justify-center text-[10px] text-ink-500">
+                    [Visual Hero &bull; 100vw]
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white dark:bg-darkLinen-800 border-2 border-dashed border-linen-300 dark:border-darkLinen-600">
+                <div class="flex justify-between text-ink-500 pb-2 border-b border-linen-200 dark:border-darkLinen-600 mb-3">
+                  <span>02_DISCOVERY</span>
+                  <span class="text-wine-500">Node #2</span>
+                </div>
+                <div class="space-y-2">
+                  <div class="h-4 bg-linen-200 dark:bg-darkLinen-600 rounded w-2/3"></div>
+                  <div class="grid grid-cols-2 gap-2 mt-2">
+                    <div class="h-14 border border-dashed border-linen-300 dark:border-darkLinen-600 rounded-lg p-1.5">
+                      <div class="h-2 bg-linen-200 dark:bg-darkLinen-600 rounded w-3/4 mb-1"></div>
+                    </div>
+                    <div class="h-14 border border-dashed border-linen-300 dark:border-darkLinen-600 rounded-lg p-1.5">
+                      <div class="h-2 bg-linen-200 dark:bg-darkLinen-600 rounded w-3/4 mb-1"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white dark:bg-darkLinen-800 border-2 border-dashed border-linen-300 dark:border-darkLinen-600">
+                <div class="flex justify-between text-ink-500 pb-2 border-b border-linen-200 dark:border-darkLinen-600 mb-3">
+                  <span>03_ACTION</span>
+                  <span class="text-wine-500">Conversion</span>
+                </div>
+                <div class="space-y-2">
+                  <div class="h-4 bg-linen-200 dark:bg-darkLinen-600 rounded w-1/2"></div>
+                  <div class="h-8 border border-linen-300 dark:border-darkLinen-600 rounded-lg flex items-center justify-center text-[10px] text-ink-500">
+                    Input Field
+                  </div>
+                  <div class="h-8 bg-wine-500/20 border border-wine-500/40 rounded-lg flex items-center justify-center text-[10px] text-wine-600 dark:text-wine-400 font-bold">
+                    [Primary Action Button]
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 3: Figma Inspect Mode -->
+        <div id="view-inspect" class="w-full hidden transition-opacity duration-300 font-mono">
+          <div class="bg-darkLinen-900 text-linen-100 rounded-2xl p-6 border border-darkLinen-500 shadow-2xl max-w-3xl mx-auto space-y-4">
+            
+            <div class="flex items-center justify-between border-b border-darkLinen-700 pb-3">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-wine-500"></span>
+                <span class="text-xs text-wine-400 font-bold uppercase tracking-wider">DEV_INSPECT // Figma Design System Tokens</span>
+              </div>
+              <span class="text-[11px] text-darkLinen-500">Component: Card_Primary</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+              <div class="p-4 rounded-xl bg-black/40 border border-darkLinen-700 space-y-1.5">
+                <div class="text-[11px] uppercase text-linen-400 font-bold mb-2">&bull; Layout &amp; Box Model</div>
+                <div><span class="text-wine-400">display:</span> flex;</div>
+                <div><span class="text-wine-400">flex-direction:</span> column;</div>
+                <div><span class="text-wine-400">gap:</span> 16px; <span class="text-ink-500">/* 2 * 8pt unit */</span></div>
+                <div><span class="text-wine-400">padding:</span> 24px; <span class="text-ink-500">/* 3 * 8pt unit */</span></div>
+                <div><span class="text-wine-400">border-radius:</span> 16px;</div>
+                <div><span class="text-wine-400">border:</span> 1px solid <span class="text-amber-300">#ded7cb</span>;</div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-black/40 border border-darkLinen-700 space-y-1.5">
+                <div class="text-[11px] uppercase text-linen-400 font-bold mb-2">&bull; Typography &amp; Color Tokens</div>
+                <div><span class="text-wine-400">font-family:</span> 'Plus Jakarta Sans', sans-serif;</div>
+                <div><span class="text-wine-400">font-weight:</span> 600;</div>
+                <div><span class="text-wine-400">color:</span> <span class="text-amber-300">#b11f4b</span>; <span class="text-ink-500">/* Tanuja Crimson Accent */</span></div>
+                <div><span class="text-wine-400">background:</span> <span class="text-amber-300">#f7f4ef</span>; <span class="text-ink-500">/* Warm Linen Canvas */</span></div>
+                <div><span class="text-wine-400">contrast-ratio:</span> <span class="text-wine-400">7.8:1 (AAA)</span>;</div>
+              </div>
+            </div>
+
+            <div class="pt-2 flex items-center justify-between text-[11px] text-linen-300">
+              <span class="text-wine-400 flex items-center gap-1">
+                &bull; AutoLayout verified in Figma &bull; CSS Synchronized
+              </span>
+              <button 
+                id="copy-css-btn"
+                class="px-3 py-1 rounded bg-darkLinen-700 hover:bg-darkLinen-600 text-wine-400 transition-colors"
+              >
+                Copy Tokens
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Tabs Script -->
+<script>
+  const tabUI = document.getElementById('tab-ui');
+  const tabWireframe = document.getElementById('tab-wireframe');
+  const tabInspect = document.getElementById('tab-inspect');
+
+  const viewUI = document.getElementById('view-ui');
+  const viewWireframe = document.getElementById('view-wireframe');
+  const viewInspect = document.getElementById('view-inspect');
+
+  const tabs = [
+    { btn: tabUI, view: viewUI },
+    { btn: tabWireframe, view: viewWireframe },
+    { btn: tabInspect, view: viewInspect }
+  ];
+
+  tabs.forEach(({ btn, view }) => {
+    if (!btn || !view) return;
+    btn.addEventListener('click', () => {
+      tabs.forEach(t => {
+        t.btn.classList.remove('bg-white', 'dark:bg-darkLinen-800', 'text-wine-600', 'dark:text-wine-400', 'font-semibold', 'shadow-sm');
+        t.btn.classList.add('text-ink-700', 'dark:text-linen-300');
+        t.btn.setAttribute('aria-selected', 'false');
+        t.view.classList.add('hidden');
+      });
+
+      btn.classList.add('bg-white', 'dark:bg-darkLinen-800', 'text-wine-600', 'dark:text-wine-400', 'font-semibold', 'shadow-sm');
+      btn.classList.remove('text-ink-700', 'dark:text-linen-300');
+      btn.setAttribute('aria-selected', 'true');
+      view.classList.remove('hidden');
+    });
+  });
+
+  const copyBtn = document.getElementById('copy-css-btn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      const code = `/* Tanuja-inspired Tokens for Abhilasha Dhar */\ndisplay: flex;\nflex-direction: column;\ngap: 16px;\npadding: 24px;\nborder-radius: 16px;\nbackground: #f7f4ef;\ncolor: #b11f4b;`;
+      navigator.clipboard.writeText(code).then(() => {
+        copyBtn.innerText = 'Copied!';
+        setTimeout(() => { copyBtn.innerText = 'Copy Tokens'; }, 2000);
+      });
+    });
+  }
+</script>

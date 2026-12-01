@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --cp-bg: #f7f4ef;
+    --cp-bg-elevated: #fcfbf8;
+    --cp-surface: #ffffff;
+    --cp-surface-soft: #f4f0e8;
+    --cp-border: #ded7cb;
+    --cp-border-strong: #968e82;
+    --cp-text: #242424;
+    --cp-text-muted: #5c5c5c;
+    --cp-text-soft: #6f6f6f;
+    --cp-accent: #b11f4b;
+    --cp-accent-hover: #9a1a41;
+    --cp-accent-soft: rgba(177, 31, 75, 0.08);
+    --cp-accent-fg: #ffffff;
+    --cp-highlight: rgba(177, 31, 75, 0.12);
+  }
+
+  .dark {
+    --cp-bg: #151412;
+    --cp-bg-elevated: #1b1916;
+    --cp-surface: #22201c;
+    --cp-surface-soft: #2a2723;
+    --cp-border: #38342e;
+    --cp-border-strong: #5a544c;
+    --cp-text: #f3efe8;
+    --cp-text-muted: #aba498;
+    --cp-text-soft: #857e74;
+    --cp-accent: #e24a73;
+    --cp-accent-hover: #f0648b;
+    --cp-accent-soft: rgba(226, 74, 115, 0.15);
+    --cp-accent-fg: #ffffff;
+    --cp-highlight: rgba(226, 74, 115, 0.2);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--cp-bg);
+    color: var(--cp-text);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  em {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--cp-accent);
+  }
+
+  ::selection {
+    background-color: var(--cp-highlight);
+    color: var(--cp-accent);
+  }
+}
+
+/* Tanuja-style Monospace Eyebrow & Meta */
+.eyebrow, .edition, .meta-mono {
+  font-family: Consolas, "Courier New", Courier, monospace;
+  letter-spacing: 1.5px;
+}
+
+/* Tactile Linen Paper Texture */
+.paper-texture {
+  background-color: var(--cp-bg);
+  background-image: radial-gradient(rgba(177, 31, 75, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.dark .paper-texture {
+  background-image: radial-gradient(rgba(226, 74, 115, 0.04) 1px, transparent 0);
+}
+
+.card-tanuja {
+  background-color: var(--cp-surface);
+  border: 1px solid var(--cp-border);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-tanuja:hover {
+  border-color: var(--cp-border-strong);
+  box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.08);
+}
+
+.dark .card-tanuja:hover {
+  box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.4);
+}

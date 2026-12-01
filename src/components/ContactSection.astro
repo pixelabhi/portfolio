@@ -1,0 +1,108 @@
+---
+// Tanuja-inspired Contact Section: Editorial typography, direct contact channels, and tactile buttons
+---
+
+<section id="contact" class="py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12">
+    
+    <div class="max-w-3xl mx-auto text-center space-y-6">
+      
+      <!-- Eyebrow -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-darkLinen-700 border border-linen-300 dark:border-darkLinen-500 text-xs font-mono text-ink-700 dark:text-linen-300">
+        <span class="w-2 h-2 rounded-full bg-wine-500 animate-pulse"></span>
+        <span>06 // CONNECT &bull; COLLABORATE</span>
+      </div>
+
+      <!-- Heading -->
+      <h2 class="text-4xl sm:text-5xl md:text-6xl font-normal text-ink-900 dark:text-linen-100 tracking-tight leading-tight">
+        Have an internship, project, or <em>idea</em> in mind?
+      </h2>
+
+      <p class="text-base sm:text-lg text-ink-700 dark:text-linen-300 max-w-xl mx-auto leading-relaxed">
+        I am actively seeking UI/UX design internship opportunities and creative design teams. Let's make something thoughtful together.
+      </p>
+
+      <!-- 3 Channels Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-8 text-left">
+        
+        <!-- Email -->
+        <div class="p-6 rounded-2xl bg-white dark:bg-darkLinen-700 border border-linen-300 dark:border-darkLinen-500 shadow-sm card-tanuja">
+          <div class="text-[11px] font-mono text-ink-500 dark:text-darkLinen-500 uppercase tracking-wider flex items-center justify-between">
+            <span>DIRECT EMAIL</span>
+            <button
+              id="copy-email-btn"
+              class="text-wine-500 dark:text-wine-400 hover:underline text-[10px] font-bold"
+            >
+              COPY
+            </button>
+          </div>
+          <a
+            href="mailto:abhilashadhar6@gmail.com"
+            class="text-sm font-bold text-ink-900 dark:text-linen-100 hover:text-wine-500 transition-colors block mt-2 break-all"
+          >
+            abhilashadhar6@gmail.com
+          </a>
+          <div class="text-[11px] text-ink-500 mt-2 font-mono">Replies within 24h</div>
+        </div>
+
+        <!-- Phone -->
+        <div class="p-6 rounded-2xl bg-white dark:bg-darkLinen-700 border border-linen-300 dark:border-darkLinen-500 shadow-sm card-tanuja">
+          <div class="text-[11px] font-mono text-ink-500 dark:text-darkLinen-500 uppercase tracking-wider flex items-center justify-between">
+            <span>PHONE / CALL</span>
+            <span class="text-ink-500 text-[10px]">India</span>
+          </div>
+          <a
+            href="tel:9339654722"
+            class="text-sm font-bold text-ink-900 dark:text-linen-100 hover:text-wine-500 transition-colors block mt-2 font-mono"
+          >
+            +91 9339654722
+          </a>
+          <div class="text-[11px] text-ink-500 mt-2 font-mono">Calls &amp; WhatsApp</div>
+        </div>
+
+        <!-- LinkedIn -->
+        <div class="p-6 rounded-2xl bg-white dark:bg-darkLinen-700 border border-linen-300 dark:border-darkLinen-500 shadow-sm card-tanuja">
+          <div class="text-[11px] font-mono text-ink-500 dark:text-darkLinen-500 uppercase tracking-wider flex items-center justify-between">
+            <span>LINKEDIN</span>
+            <span class="text-wine-500 font-bold">&rarr;</span>
+          </div>
+          <a
+            href="https://www.linkedin.com/in/abhilasha-dhar-47a2a7355"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-sm font-bold text-ink-900 dark:text-linen-100 hover:text-wine-500 transition-colors block mt-2 truncate"
+          >
+            abhilasha-dhar-47a2a7355
+          </a>
+          <div class="text-[11px] text-ink-500 mt-2 font-mono">Connect &amp; Message</div>
+        </div>
+
+      </div>
+
+      <!-- Big Contact Button CTA (Tanuja Style) -->
+      <div class="pt-8">
+        <a
+          href="mailto:abhilashadhar6@gmail.com?subject=Hello%20Abhilasha%20-%20UI%2FUX%20Design%20Opportunity"
+          class="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-ink-900 dark:bg-linen-100 hover:bg-wine-500 dark:hover:bg-wine-500 text-white dark:text-ink-900 dark:hover:text-white font-bold text-sm tracking-tight transition-all duration-200 shadow-md"
+        >
+          <span>Say Hello via Email</span>
+          <span class="text-wine-500 dark:text-wine-600 font-bold group-hover:text-white">&rarr;</span>
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+  const copyEmailBtn = document.getElementById('copy-email-btn');
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('abhilashadhar6@gmail.com').then(() => {
+        copyEmailBtn.innerText = 'COPIED!';
+        setTimeout(() => { copyEmailBtn.innerText = 'COPY'; }, 2000);
+      });
+    });
+  }
+</script>
